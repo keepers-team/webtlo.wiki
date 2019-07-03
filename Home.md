@@ -2,7 +2,7 @@
 
 ## Общие сведения
 * Системные требования
-* Поддерживаемые торрент-клиенты
+* [Поддерживаемые торрент-клиенты](https://github.com/berkut-174/webtlo/wiki/Supported-torrent-clients)
 * Известные проблемы
 
 ## Установка
@@ -15,18 +15,18 @@
 
 ## Описание настроек
 * [Авторизация на форуме](https://github.com/berkut-174/webtlo/wiki/Authorization-forum)
-* Прокси-сервер
+* [Прокси-сервер](https://github.com/berkut-174/webtlo/wiki/Proxy-server)
 * [Торрент-клиенты](https://github.com/berkut-174/webtlo/wiki/Torrent-clients)
-* Сканируемые подразделы
-* Управление раздачами
-* Загрузка торрент-файлов
+* [Сканируемые подразделы](https://github.com/berkut-174/webtlo/wiki/Scanning-subsection)
+* [Управление раздачами](https://github.com/berkut-174/webtlo/wiki/Topics-control)
+* [Загрузка торрент-файлов](https://github.com/berkut-174/webtlo/wiki/Downloading-torrent-files)
 * [Расширенные параметры](https://github.com/berkut-174/webtlo/wiki/Advanced-parameters)
 
 ## Описание работы программы
-* Фильтрация раздач
-* Запуск скриптов
+* [Фильтрация раздач](https://github.com/berkut-174/webtlo/wiki/Topics-filtering)
+* [Запуск скриптов](https://github.com/berkut-174/webtlo/wiki/Running-scripts)
 
 ## Решение проблем
 
 ## Разработка
-* Стандарт оформления кода
+* [Стандарт оформления кода](https://github.com/berkut-174/webtlo/wiki/Coding-style)
