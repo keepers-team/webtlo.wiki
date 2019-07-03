@@ -6,21 +6,21 @@
 * Известные проблемы
 
 ## Установка
-* Windows
-* Base ALT/ALT Linux
-* Ubuntu
-* NAS4Free
-* OpenMediaVault
-* Debian
+* [Windows](https://github.com/berkut-174/webtlo/wiki/Windows)
+* [Base ALT/ALT Linux](https://github.com/berkut-174/webtlo/wiki/Base-ALT)
+* [Ubuntu](https://github.com/berkut-174/webtlo/wiki/Ubuntu)
+* [NAS4Free](https://github.com/berkut-174/webtlo/wiki/NAS4Free)
+* [OpenMediaVault](https://github.com/berkut-174/webtlo/wiki/OpenMediaVault)
+* [Debian](https://github.com/berkut-174/webtlo/wiki/Debian)
 
 ## Описание настроек
-* Авторизация
+* [Авторизация на форуме](https://github.com/berkut-174/webtlo/wiki/Authorization-forum)
 * Прокси-сервер
-* Торрент-клиенты
+* [Торрент-клиенты](https://github.com/berkut-174/webtlo/wiki/Torrent-clients)
 * Сканируемые подразделы
 * Управление раздачами
 * Загрузка торрент-файлов
-* Расширенные параметры
+* [Расширенные параметры](https://github.com/berkut-174/webtlo/wiki/Advanced-parameters)
 
 ## Описание работы программы
 * Фильтрация раздач
