@@ -1,9 +1,9 @@
 Добро пожаловать на страницу web-TLO wiki!
 
 ## Общие сведения
-* Системные требования
+* [Системные требования](https://github.com/berkut-174/webtlo/wiki/System-requirements)
 * [Поддерживаемые торрент-клиенты](https://github.com/berkut-174/webtlo/wiki/Supported-torrent-clients)
-* Известные проблемы
+* [Известные проблемы](https://github.com/berkut-174/webtlo/wiki/Issues)
 
 ## Установка
 * [Windows](https://github.com/berkut-174/webtlo/wiki/Windows)
