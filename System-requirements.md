@@ -8,7 +8,7 @@
 * веб-браузер Google Chrome, Mozilla Firefox
 
 Для корректной работы необходимы следующие расширения PHP:
-* [Многобайтовые строки](https://www.php.net/manual/ru/mbstring.installation.php)
 * [cURL](https://www.php.net/manual/ru/curl.installation.php)
 * [SQLite (PDO)](https://www.php.net/manual/ru/sqlite.installation.php)
 * [DOM/XML](https://www.php.net/manual/ru/dom.installation.php)
+* [mbstring](https://www.php.net/manual/ru/mbstring.installation.php)
