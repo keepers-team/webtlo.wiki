@@ -17,6 +17,7 @@
 * [Авторизация на форуме](https://github.com/berkut-174/webtlo/wiki/Authorization-forum)
 * [Прокси-сервер](https://github.com/berkut-174/webtlo/wiki/Proxy-server)
 * [Торрент-клиенты](https://github.com/berkut-174/webtlo/wiki/Torrent-clients)
+  * [rTorrent](https://github.com/berkut-174/webtlo/wiki/rTorrent)
 * [Сканируемые подразделы](https://github.com/berkut-174/webtlo/wiki/Scanning-subsection)
 * [Управление раздачами](https://github.com/berkut-174/webtlo/wiki/Topics-control)
 * [Загрузка торрент-файлов](https://github.com/berkut-174/webtlo/wiki/Downloading-torrent-files)
