@@ -3,7 +3,7 @@
 ## Общие сведения
 * [Системные требования](https://github.com/berkut-174/webtlo/wiki/System-requirements)
 * [Поддерживаемые торрент-клиенты](https://github.com/berkut-174/webtlo/wiki/Supported-torrent-clients)
-  * [rTorrrent](https://github.com/berkut-174/webtlo/wiki/rTorrent)
+  * [rTorrent](https://github.com/berkut-174/webtlo/wiki/rTorrent)
 * [Известные проблемы](https://github.com/berkut-174/webtlo/wiki/Issues)
 
 ## Установка
