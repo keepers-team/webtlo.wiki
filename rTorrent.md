@@ -38,11 +38,6 @@ network.scgi.open_port = 127.0.0.1:5000
         ErrorLog /var/log/httpd2/rtorrent-error.log
         ProxyPass /RPC2 scgi://127.0.0.1:5000
         TimeOut 600
-        <FilesMatch "\.php$">
-            <If "-f %{REQUEST_FILENAME}">
-                SetHandler "proxy:fcgi://127.0.0.1:9000"
-            </If>
-        </FilesMatch>
         <Directory /var/log/httpd2/torrents-access.log>
             AllowOverride all
             Require all granted
