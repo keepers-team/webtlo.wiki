@@ -3,6 +3,7 @@
 * Apache 2.4+
 * XML-RPC 1.00+
 * rTorrent 0.9.7+ собранный с флагом `--with-xmlrpc-c`
+* веб-интерфейс [ruTorrent](https://github.com/Novik/ruTorrent) (необязательно)
 
 ## Порядок настройки
 
@@ -28,7 +29,7 @@ network.scgi.open_port = 127.0.0.1:5000
 #network.scgi.open_local = (cat,(session.path),rpc.socket)
 #execute.nothrow = chmod,770,(cat,(session.path),rpc.socket)
 ```
-
+Создаём файл виртуального хоста:
 ```bash
 <VirtualHost *:80>
         ServerName rtorrent.loc
@@ -46,10 +47,12 @@ network.scgi.open_port = 127.0.0.1:5000
 </VirtualHost>
 ```
 
+Выключаем хост по умолчанию:
 ```bash
 e2dissite default
 ```
 
+Включаем хост rtorrent.loc:
 ```bash
 a2ensite rtorrent.loc
 ```
