@@ -12,3 +12,4 @@
 * [SQLite (PDO)](https://www.php.net/manual/ru/sqlite.installation.php)
 * [DOM/XML](https://www.php.net/manual/ru/dom.installation.php)
 * [mbstring](https://www.php.net/manual/ru/mbstring.installation.php)
+* [XML-RPC](https://www.php.net/manual/ru/book.xmlrpc.php) (для взаимодействия с rTorrent)
