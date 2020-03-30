@@ -3,7 +3,13 @@
 ## Общие сведения
 * [Системные требования](https://github.com/berkut-174/webtlo/wiki/System-requirements)
 * [Поддерживаемые торрент-клиенты](https://github.com/berkut-174/webtlo/wiki/Supported-torrent-clients)
+  * [Deluge](https://github.com/berkut-174/webtlo/wiki/Deluge)
+  * [KTorrent](https://github.com/berkut-174/webtlo/wiki/KTorrent)
+  * [qBittorrent](https://github.com/berkut-174/webtlo/wiki/qBittorrent)
   * [rTorrent](https://github.com/berkut-174/webtlo/wiki/rTorrent)
+  * [Transmission](https://github.com/berkut-174/webtlo/wiki/Transmission)
+  * [uTorrent](https://github.com/berkut-174/webtlo/wiki/uTorrent)
+  * [Vuze](https://github.com/berkut-174/webtlo/wiki/Vuze)
 * [Известные проблемы](https://github.com/berkut-174/webtlo/wiki/Issues)
 
 ## Установка
