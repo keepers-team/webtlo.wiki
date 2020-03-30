@@ -7,12 +7,102 @@
 
 ## Порядок настройки
 
-Устанавливаем пакеты:
+На примере дистрибутива **Ubuntu 20.04 LTS (Focal Fossa)**.
+
+Получаем права root:
 ```bash
-apt-get install rtorrent apache2
+sudo -i
 ```
 
-Забираем шаблон для конфигурационного файла:
+Устанавливаем пакеты:
+> libapache2-mod-php для работы ruTorrent
+```bash
+apt install rtorrent apache2 curl libapache2-mod-php
+```
+
+Создаём файл виртуального хоста:
+```bash
+cat > /etc/apache2/sites-available/rtorrent.loc.conf << EOF
+<VirtualHost *:80>
+        ServerName rtorrent.loc
+        DocumentRoot /var/www/rtorrent
+        DirectoryIndex index.html index.php
+        CustomLog /var/log/apache2/rtorrent-access.log common
+        ErrorLog /var/log/apache2/rtorrent-error.log
+        ProxyPass /RPC2 scgi://127.0.0.1:5000
+        TimeOut 600
+        <Directory /var/log/apache2/torrents-access.log>
+            AllowOverride all
+            Require all granted
+            Options +Indexes +FollowSymlinks
+        </Directory>
+</VirtualHost>
+EOF
+```
+
+Устанавливаем веб-интерфейс ruTorrent:
+```bash
+wget https://github.com/Novik/ruTorrent/archive/v3.9.zip
+unzip -d /var/www/ v3.9.zip
+mv /var/www/ruTorrent-3.9 /var/www/rtorrent
+chown www-data: -R /var/www/rtorrent/share/{torrents,settings}
+rm -f v3.9.zip
+```
+
+Отключаем все плагины ruTorrent (не разбирался почему они корректно не работают)
+```bash
+sed -i '/^\w/s|[^= ]*$|no|g' /var/www/rtorrent/conf/plugins.ini
+```
+
+Включаем виртуальный хост и нужные модули:
+```bash
+a2dissite 000-default
+a2ensite rtorrent.loc
+a2enmod proxy_scgi
+```
+
+Перезапускаем apache2:
+```bash
+systemctl restart apache2
+```
+
+Создадим файл службы rTorrent:
+```bash
+cat > /etc/systemd/system/rtorrent.service << EOF
+[Unit]
+Description=rTorrent Daemon Service
+Documentation=man:rtorrent(1)
+Wants=network-online.target
+After=network-online.target nss-lookup.target
+
+[Service]
+# if you have systemd >= 240, you probably want to use Type=exec instead
+Type=simple
+User=rtorrent
+ExecStart=/usr/bin/rtorrent
+TimeoutStopSec=infinity
+
+[Install]
+WantedBy=multi-user.target
+EOF
+```
+
+Заставим systemd прочитать нашу новую службу:
+```bash
+systemctl daemon-reload
+```
+
+Добавим отдельного пользователя для работы rTorrent:
+```bash
+adduser rtorrent
+```
+
+Войдём в его окружение:
+```bash
+su - rtorrent
+```
+
+Заберём шаблон для конфигурационного файла rTorrent:
 ```bash
 curl -Ls "https://raw.githubusercontent.com/wiki/rakshasa/rtorrent/CONFIG-Template.md" \
     | sed -ne "/^######/,/^### END/p" \
@@ -20,45 +110,31 @@ curl -Ls "https://raw.githubusercontent.com/wiki/rakshasa/rtorrent/CONFIG-Templa
 mkdir -p ~/rtorrent
 ```
 
-Задействуем в настройках rTorrent режим демона, правим файл ~/.rtorrent.rc:
+Задействуем в настройках rTorrent режим демона:
 ```bash
-## Run the rTorrent process as a daemon in the background
-## (and control via XMLRPC sockets)
+cat >> ~/.rtorrent.rc << EOF
 system.daemon.set = true
 network.scgi.open_port = 127.0.0.1:5000
-#network.scgi.open_local = (cat,(session.path),rpc.socket)
-#execute.nothrow = chmod,770,(cat,(session.path),rpc.socket)
-```
-Создаём файл виртуального хоста:
-```bash
-<VirtualHost *:80>
-        ServerName rtorrent.loc
-        DocumentRoot /var/www/vhosts/rtorrent
-        DirectoryIndex index.html index.php
-        CustomLog /var/log/httpd2/rtorrent-access.log common
-        ErrorLog /var/log/httpd2/rtorrent-error.log
-        ProxyPass /RPC2 scgi://127.0.0.1:5000
-        TimeOut 600
-        <Directory /var/log/httpd2/torrents-access.log>
-            AllowOverride all
-            Require all granted
-            Options +Indexes +FollowSymlinks
-        </Directory>
-</VirtualHost>
+EOF
 ```
 
-Выключаем хост по умолчанию:
+Вернёмся в окружение root:
 ```bash
-e2dissite default
+exit
 ```
 
-Включаем хост rtorrent.loc:
+Отключим пользователю rtorrent доступ к /bin/bash:
 ```bash
-a2ensite rtorrent.loc
+usermod -s /usr/sbin/nologin rtorrent
 ```
 
-Включаем модули:
+Добавим службу rtorrent.service в автозапуск и одновременно запустим:
 ```bash
-a2enmod proxy
-a2enmod proxy_scgi
+systemctl enable --now rtorrent.service
 ```
+
+На этом первоначальная настройка окончена. Дополнительную информацию по тонкой настройке rTorrent можно найти на сайте разработчика https://github.com/rakshasa/rtorrent/wiki#users-manual
+
+## Примечание
+
+ruTorrent будет писать в лог "ruTorrent не может определить UID пользователя rTorrent. Часть функциональности будет недоступна.", но на работу с web-TLO это не влияет.
