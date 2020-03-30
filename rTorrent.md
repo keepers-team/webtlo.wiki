@@ -18,7 +18,7 @@ sudo -i
 ```bash
 apt install rtorrent apache2 curl libapache2-mod-php
 ```
-> libapache2-mod-php для работы ruTorrent
+> libapache2-mod-php нужен для работы ruTorrent
 
 Создаём файл виртуального хоста:
 ```bash
