@@ -5,4 +5,5 @@
 * [Transmission](https://github.com/transmission/transmission/blob/2.9x/extras/rpc-spec.txt) 2.82 и выше
 * Vuze 5.7.0.0 [ plugin [Web Remote](http://plugins.vuze.com/details/xmwebui) 0.5.11 ]
 * Deluge 1.3.15 [ plugin [WebUi](https://deluge.readthedocs.io/en/latest/reference/webapi.html) 0.1 ]
+* [rTorrent](https://rtorrent-docs.readthedocs.io/en/latest/cmd-ref.html) 0.9.7 и выше
 * KTorrent 4.3.1
