@@ -15,10 +15,10 @@ sudo -i
 ```
 
 Устанавливаем пакеты:
-> libapache2-mod-php для работы ruTorrent
 ```bash
 apt install rtorrent apache2 curl libapache2-mod-php
 ```
+> libapache2-mod-php для работы ruTorrent
 
 Создаём файл виртуального хоста:
 ```bash
