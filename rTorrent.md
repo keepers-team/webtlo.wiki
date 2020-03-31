@@ -42,11 +42,11 @@ EOF
 
 Устанавливаем веб-интерфейс ruTorrent:
 ```bash
-wget https://github.com/Novik/ruTorrent/archive/v3.9.zip
-unzip -d /var/www/ v3.9.zip
-mv /var/www/ruTorrent-3.9 /var/www/rtorrent
+wget https://github.com/Novik/ruTorrent/archive/v3.10-beta.zip
+unzip -d /var/www/ v3.10-beta.zip
+mv /var/www/ruTorrent-3.10-beta /var/www/rtorrent
 chown www-data: -R /var/www/rtorrent/share/{torrents,settings}
-rm -f v3.9.zip
+rm -f v3.10-beta.zip
 ```
 
 Отключаем все плагины ruTorrent (не разбирался почему они корректно не работают)
@@ -134,7 +134,3 @@ systemctl enable --now rtorrent.service
 ```
 
 На этом первоначальная настройка окончена. Дополнительную информацию по тонкой настройке rTorrent можно найти на сайте разработчика https://github.com/rakshasa/rtorrent/wiki#users-manual
-
-## Примечание
-
-ruTorrent будет писать в лог "ruTorrent не может определить UID пользователя rTorrent. Часть функциональности будет недоступна.", но на работу с web-TLO это не влияет.
