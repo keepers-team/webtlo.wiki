@@ -128,7 +128,7 @@ exit
 usermod -s /usr/sbin/nologin rtorrent
 ```
 
-Добавим службу rtorrent.service в автозапуск и одновременно запустим:
+Добавим службу rtorrent в автозапуск и одновременно запустим:
 ```bash
 systemctl enable --now rtorrent.service
 ```
