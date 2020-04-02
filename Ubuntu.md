@@ -14,7 +14,7 @@ php-mbstring php-sqlite3 php-xml unzip
 `unzip web-TLO-1.0.0.2.zip -d /var/www/`
 
 Создаём файл виртуального хоста:
-```
+```bash
 cat > /etc/apache2/sites-available/webtlo.local.conf <<EOF
 <VirtualHost *:80>
 	ServerName webtlo.local
