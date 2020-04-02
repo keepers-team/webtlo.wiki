@@ -83,3 +83,5 @@ suhosin.request.max_vars = 100000
 `chkconfig httpd2 on`
 
 Открываем в браузере страницу http://webtlo.local.
+
+![1000020100000431000001D2FD687FA064007E5A](https://user-images.githubusercontent.com/32463123/78281047-c30d7b80-7522-11ea-902a-aee38b4a3274.png)
