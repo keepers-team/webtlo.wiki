@@ -23,8 +23,8 @@ cat > /etc/httpd2/conf/sites-available/webtlo.local.conf <<EOF
 	<Directory /var/www/vhosts/webtlo.local>
 		AllowOverride All
 		Order allow,deny
-    Deny from all
-    Allow from 127.0.0.1
+                Deny from all
+                Allow from 127.0.0.1
 		Options -Indexes
 	</Directory>
 </VirtualHost>
