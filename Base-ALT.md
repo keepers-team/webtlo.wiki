@@ -15,7 +15,7 @@ php5-curl php5-pdo_sqlite php5-dom unzip
 
 Создаём файл виртуального хоста:
 
-```
+```bash
 cat > /etc/httpd2/conf/sites-available/webtlo.local.conf <<EOF
 <VirtualHost *:80>
 	ServerName webtlo.local
