@@ -1,9 +1,6 @@
 Все процедуры выполнялись на дистрибутиве NAS4Free 11.0.0.4 ([ссылка](https://cloud.mail.ru/public/DLVg/RLQ1PHD97)
 на образ). 
-Установка проводилась в режиме
-
-`«Install 'Full' OS/MBR on HDD/SSD + DATA/SWAP (For Expert)».` 
-
+Установка проводилась в режиме `«Install 'Full' OS/MBR on HDD/SSD + DATA/SWAP (For Expert)».` 
 Размеры корневого раздела и файла подкачки
 выбраны по умолчанию. В настройках веб-интерфейса необходимо включить
 доступ по SSH.
@@ -11,7 +8,7 @@
 Подключаемся по SSH и устанавливаем необходимые пакеты,
 предварительно выполнив `pkg update`:
 
-```
+```bash
 pkg install php70-{curl,extensions,gettext,mbstring} \
 mod_php70 apache24 unzip
 ```
