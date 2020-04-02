@@ -73,5 +73,6 @@ Listen 801
 Для доступа к стандартному веб-интерфейсу OpenMediaVault используйте
 адрес http://192.168.1.2.
 
+![1000020100000431000001D2E7E68E6D37244978](https://user-images.githubusercontent.com/32463123/78280988-a5d8ad00-7522-11ea-823e-09b292df25bf.png)
 
 
