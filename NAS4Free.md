@@ -84,3 +84,5 @@ EOF
 
 Для доступа к стандартному веб-интерфейсу NAS4Free используйте адрес
 http://192.168.1.2.
+
+![1000020100000431000001D256E7354F4AA3CF81](https://user-images.githubusercontent.com/32463123/78280884-79bd2c00-7522-11ea-95ea-f1c4ffde5f8e.png)
