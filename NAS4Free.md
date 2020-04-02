@@ -16,7 +16,7 @@ pkg install php70-{curl,extensions,gettext,mbstring} \
 mod_php70 apache24 unzip
 ```
 Приводим к требуемому виду содержимое файла `/usr/local/etc/apache24/extra/httpd-vhosts.conf`:
-```
+```bash
 cat > /usr/local/etc/apache24/extra/httpd-vhosts.conf <<EOF
 <VirtualHost *:803>
 	ServerName webtlo.local
@@ -37,7 +37,7 @@ EOF
 
 
 Добавляем в конец файла `/usr/local/etc/apache24/httpd.conf`:
-```
+```bash
 cat >> /usr/local/etc/apache24/httpd.conf << EOF
 <IfModule dir_module>
     DirectoryIndex index.php
