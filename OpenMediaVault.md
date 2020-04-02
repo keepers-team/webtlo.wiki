@@ -10,7 +10,7 @@ php5-sqlite unzip
 `unzip web-TLO-1.0.0.2.zip -d /var/www/`
 
 Приводим к требуемому виду содержимое файла `/etc/apache2/sites-available/webtlo.local`:
-```
+```bash
 cat > /etc/apache2/sites-available/webtlo.local.conf <<EOF
 <VirtualHost *:801>
 	ServerName webtlo.local
