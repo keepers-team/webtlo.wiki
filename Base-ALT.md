@@ -1,4 +1,4 @@
-На примере дистрибутива Альт Линукс [Кентавр 7.0.5.](https://www.altlinux.org/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0)
+На примере дистрибутива Альт Линукс [Кентавр 7.0.5.](https://www.altlinux.org/Альт_Линукс_7.0_Кентавр)
 
 Переходим в режим суперпользователя (root):
 
@@ -72,8 +72,8 @@ suhosin.request.max_vars = 100000
 
 `mkdir -p /var/www/vhosts/webtlo.local/data`
 
-`chown apache2: -R /var/www/vhosts/webtlo.local/data
-`
+`chown apache2: -R /var/www/vhosts/webtlo.local/data`
+
 Выполняем перезапуск сервиса apache2:
 
 `service httpd2 restart`
