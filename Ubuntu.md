@@ -1,4 +1,4 @@
-На примере дистрибутива Ubuntu 18.04.1 LTS (Bionic Beaver).
+На примере дистрибутива **Ubuntu 18.04.1 LTS (Bionic Beaver)**.
 
 Получаем права root:
 
