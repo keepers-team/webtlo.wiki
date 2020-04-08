@@ -2,11 +2,15 @@
 
 Переходим в режим суперпользователя (root):
 
-`sudo -i`
+```bash
+sudo -i
+```
 
 Устанавливаем tor:
 
-`apt install tor`
+```bash
+apt install tor
+```
 
 При необходимости изменяем конфигурационный файл `/etc/tor/torrc`.
 
@@ -14,6 +18,8 @@
 
 Добавляем tor в автозапуск и одновременно запускаем:
 
-`systemctl enable --now tor.service`
+```bash
+systemctl enable --now tor.service
+```
 
 Для взаимодействия web-TLO с сетью Tor в настройках первого (см. [Прокси-сервер](https://github.com/berkut-174/webtlo/wiki/Proxy-server)) необходимо указать (настройки по умолчанию): тип прокси-сервера — «SOCKS4A», адрес — «localhost» и порт — «9050». Поля «логин» и «пароль» оставить пустыми.
