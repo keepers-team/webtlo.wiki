@@ -3,15 +3,17 @@
 ## Общие сведения
 * [Системные требования](https://github.com/berkut-174/webtlo/wiki/System-requirements)
 * [Поддерживаемые торрент-клиенты](https://github.com/berkut-174/webtlo/wiki/Supported-torrent-clients)
-  * [Deluge](https://github.com/berkut-174/webtlo/wiki/Deluge)
-  * [KTorrent](https://github.com/berkut-174/webtlo/wiki/KTorrent)
-  * [qBittorrent](https://github.com/berkut-174/webtlo/wiki/qBittorrent)
-  * [rTorrent](https://github.com/berkut-174/webtlo/wiki/rTorrent)
-  * [Transmission](https://github.com/berkut-174/webtlo/wiki/Transmission)
-  * [uTorrent](https://github.com/berkut-174/webtlo/wiki/uTorrent)
-  * [Vuze](https://github.com/berkut-174/webtlo/wiki/Vuze)
 * [Функциональные возможности](https://github.com/berkut-174/webtlo/wiki/Functionality)
 * [Известные проблемы](https://github.com/berkut-174/webtlo/wiki/Issues)
+
+## Настройка торрент-клиентов
+* [Deluge](https://github.com/berkut-174/webtlo/wiki/Deluge)
+* [KTorrent](https://github.com/berkut-174/webtlo/wiki/KTorrent)
+* [qBittorrent](https://github.com/berkut-174/webtlo/wiki/qBittorrent)
+* [rTorrent](https://github.com/berkut-174/webtlo/wiki/rTorrent)
+* [Transmission](https://github.com/berkut-174/webtlo/wiki/Transmission)
+* [uTorrent](https://github.com/berkut-174/webtlo/wiki/uTorrent)
+* [Vuze](https://github.com/berkut-174/webtlo/wiki/Vuze)
 
 ## Установка
 * [Windows](https://github.com/berkut-174/webtlo/wiki/Windows)
@@ -31,7 +33,7 @@
 * [Расширенные параметры](https://github.com/berkut-174/webtlo/wiki/Advanced-parameters)
 
 ## Автоматизация программы
-* [Описание используемых скриптов](https://github.com/berkut-174/webtlo/wiki/Scripts-describtion)
+* [Описание существующих скриптов](https://github.com/berkut-174/webtlo/wiki/Scripts-describtion)
 * [Запуск скриптов на Windows](https://github.com/berkut-174/webtlo/wiki/Running-scripts-Windows)
 * [Запуск скриптов на Linux](https://github.com/berkut-174/webtlo/wiki/Running-scripts-Linux)
 * [Фильтрация раздач](https://github.com/berkut-174/webtlo/wiki/Topics-filtering)
