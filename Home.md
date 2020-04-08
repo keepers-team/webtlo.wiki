@@ -10,6 +10,7 @@
   * [Transmission](https://github.com/berkut-174/webtlo/wiki/Transmission)
   * [uTorrent](https://github.com/berkut-174/webtlo/wiki/uTorrent)
   * [Vuze](https://github.com/berkut-174/webtlo/wiki/Vuze)
+* [Функциональные возможности](https://github.com/berkut-174/webtlo/wiki/Functionality)
 * [Известные проблемы](https://github.com/berkut-174/webtlo/wiki/Issues)
 
 ## Установка
