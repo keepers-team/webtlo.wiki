@@ -6,15 +6,6 @@
 * [Функциональные возможности](https://github.com/berkut-174/webtlo/wiki/Functionality)
 * [Известные проблемы](https://github.com/berkut-174/webtlo/wiki/Issues)
 
-## Настройка торрент-клиентов
-* [Deluge](https://github.com/berkut-174/webtlo/wiki/Deluge)
-* [KTorrent](https://github.com/berkut-174/webtlo/wiki/KTorrent)
-* [qBittorrent](https://github.com/berkut-174/webtlo/wiki/qBittorrent)
-* [rTorrent](https://github.com/berkut-174/webtlo/wiki/rTorrent)
-* [Transmission](https://github.com/berkut-174/webtlo/wiki/Transmission)
-* [uTorrent](https://github.com/berkut-174/webtlo/wiki/uTorrent)
-* [Vuze](https://github.com/berkut-174/webtlo/wiki/Vuze)
-
 ## Установка
 * [Windows](https://github.com/berkut-174/webtlo/wiki/Windows)
 * [Base ALT/ALT Linux](https://github.com/berkut-174/webtlo/wiki/Base-ALT)
