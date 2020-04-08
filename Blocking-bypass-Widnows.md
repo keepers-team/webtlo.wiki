@@ -6,7 +6,7 @@
 
 > **ВНИМАНИЕ!** Вместо «Expert Bundle» можно использовать «Tor Browser». В таком случае, нужно **НЕ** закрывать «Tor Browser» на протяжении всей работы.
 
-![tor1](https://user-images.githubusercontent.com/36425649/78822352-9acec280-79e3-11ea-8593-f1552ee30b2a.png)
+![tor1](https://user-images.githubusercontent.com/36425649/78824438-036b6e80-79e7-11ea-8781-ff0780358f24.png)
 
 В каталоге должны присутствовать две папки — «Data» и «Tor». Переходим в каталог «Tor» и запускаем файл «Tor.exe».
 
