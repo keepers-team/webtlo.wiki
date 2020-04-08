@@ -33,7 +33,7 @@
 ## Автоматизация программы
 * [Описание используемых скриптов](https://github.com/berkut-174/webtlo/wiki/Scripts-describtion)
 * [Запуск скриптов на Windows](https://github.com/berkut-174/webtlo/wiki/Running-scripts)
-* [Запуск скриптов на Linux](https://github.com/berkut-174/webtlo/wiki/Running-scripts)
+* [Запуск скриптов на Linux](https://github.com/berkut-174/webtlo/wiki/Running-scripts-Linux)
 * [Фильтрация раздач](https://github.com/berkut-174/webtlo/wiki/Topics-filtering)
 
 
