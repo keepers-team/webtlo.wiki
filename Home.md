@@ -38,6 +38,7 @@
 
 
 ## Решение проблем
+* [Обход блокировки на Windows](https://github.com/berkut-174/webtlo/wiki/Blocking-bypass-Widnows)
 
 ## Разработка
 * [Стандарт оформления кода](https://github.com/berkut-174/webtlo/wiki/Coding-style)
