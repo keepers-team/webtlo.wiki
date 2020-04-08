@@ -7,3 +7,15 @@
 * Deluge 1.3.15 [ plugin [WebUi](https://deluge.readthedocs.io/en/latest/reference/webapi.html) 0.1 ]
 * Vuze 5.7.0.0 [ plugin [Web Remote](http://plugins.vuze.com/details/xmwebui) 0.5.11 ]
 * KTorrent 4.3.1
+
+## Предварительная настройка
+
+Чтобы web-TLO мог работать с вашим торрент-клиентом, его сперва необходимо подготовить к этому:
+
+* [Deluge](https://github.com/berkut-174/webtlo/wiki/Deluge)
+* [KTorrent](https://github.com/berkut-174/webtlo/wiki/KTorrent)
+* [qBittorrent](https://github.com/berkut-174/webtlo/wiki/qBittorrent)
+* [rTorrent](https://github.com/berkut-174/webtlo/wiki/rTorrent)
+* [Transmission](https://github.com/berkut-174/webtlo/wiki/Transmission)
+* [uTorrent](https://github.com/berkut-174/webtlo/wiki/uTorrent)
+* [Vuze](https://github.com/berkut-174/webtlo/wiki/Vuze)
