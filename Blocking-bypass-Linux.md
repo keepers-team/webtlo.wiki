@@ -6,7 +6,7 @@
 
 Устанавливаем tor:
 
-`apt-get install tor`
+`apt install tor`
 
 При необходимости изменяем конфигурационный файл `/etc/tor/torrc`.
 
