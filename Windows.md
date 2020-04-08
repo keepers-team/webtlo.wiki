@@ -8,34 +8,34 @@
 Запускаем скачанный файл. Выбираем каталог для распаковки
 дистрибутива (рекомендуется использовать диск `C:\`). Нажимаем «ОК».
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/1.bmp)
+![1](https://user-images.githubusercontent.com/36425649/78809593-d95a8200-79cf-11ea-8883-47db1106d107.png)
 
 Ожидаем завершения распаковки файлов.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/2.bmp)
+![2](https://user-images.githubusercontent.com/36425649/78809706-fd1dc800-79cf-11ea-8422-50f604066e6e.png)
 
 Переходим в каталог с распакованными файлами.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/3.bmp)
+![3](https://user-images.githubusercontent.com/36425649/78809751-0c9d1100-79d0-11ea-9ed7-31da608b1b0c.png)
 
 Запускаем от имени администратора файл «Open Server x64.exe» или
 «Open Server x86.exe», в зависимости от архитектуры используемой ОС.
 
 Выбираем предпочитаемый язык интерфейса программы.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/4.bmp)
+![4](https://user-images.githubusercontent.com/36425649/78809784-17f03c80-79d0-11ea-81d0-18f181753243.png)
 
 Соглашаемся на установку «Microsoft Visual C++ Runtime & Patches».
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/5.bmp)
+![5](https://user-images.githubusercontent.com/36425649/78809836-2c343980-79d0-11ea-92a5-c9cfd776efe5.png)
 
 Ожидаем...
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/6.bmp)
+![6](https://user-images.githubusercontent.com/36425649/78809860-35250b00-79d0-11ea-9c57-488e6903c17e.png)
 
 Соглашаемся на перезапуск компьютера.
 
-![10000201000001AF000000CC6359CBADA6C7ECA7](https://user-images.githubusercontent.com/32463123/78281848-00263d80-7524-11ea-986a-4715e0e45e7d.png)
+![7](https://user-images.githubusercontent.com/36425649/78809880-3eae7300-79d0-11ea-92d1-3e31564d7c49.png)
 
 После перезагрузки снова переходим в каталог `C:\OpenServer\` и запускаем файл Open Server соответствующей архитектуры.
 
@@ -44,26 +44,26 @@
 Предварительно удаляем каталог `C:\OpenServer\domains\localhost\`.
 Скачиваем [архив](https://yadi.sk/d/XzUzKt1CJmdbdA) с web-TLO и распаковываем его в каталог `C:\OpenServer\domains\`
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/8.bmp)
+![8](https://user-images.githubusercontent.com/36425649/78809915-4d952580-79d0-11ea-98ec-3c1eb9a5d7e8.png)
 
 Внутри каталога `C:\OpenServer\domains\webtlo.local\` создаём каталог `data`.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/9.bmp)
+![9](https://user-images.githubusercontent.com/36425649/78809962-5b4aab00-79d0-11ea-8434-80afc383f51f.png)
 
 ### Настройка Open Server ###
 Открываем окно настроек Open Server.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/10.bmp)
+![10](https://user-images.githubusercontent.com/36425649/78810001-6ac9f400-79d0-11ea-90b2-b6157843500e.png)
 
 При необходимости ставим галочку «Автозапуск сервера» и «Запускать
 вместе с Windows». Также рекомендуется снять галочку «Автоматически
 проверять наличие новых версий».
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/11.bmp)
+![11](https://user-images.githubusercontent.com/36425649/78810024-71f10200-79d0-11ea-9a3e-9c759dd981c0.png)
 
 Переходим на вкладку «Сервер».
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/12.bmp)
+![12](https://user-images.githubusercontent.com/36425649/78810026-73bac580-79d0-11ea-9a64-0033f271f86e.png)
 
 Если web-TLO и все торрент-клиенты находятся на одном компьютере,
 то в поле «IP-адрес сервера» необходимо выбрать — «127.0.0.1». Если же хоть
@@ -74,7 +74,7 @@ web-TLO просто нужен доступ с другого компьюте�
 назначен компьютеру можно в настройках сетевого подключения.
 Переходим на вкладку «Модули».
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/13.bmp)
+![13](https://user-images.githubusercontent.com/36425649/78810099-9056fd80-79d0-11ea-8c42-8deb77246a53.png)
 
 >ВНИМАНИЕ! Для пользователей ОС Windows Vista/XP необходимо выбрать
 >PHP-5.4 и Apache-2.2.
@@ -89,17 +89,17 @@ web-TLO просто нужен доступ с другого компьюте�
 компьютеру в локальной сети, то в алиасы необходимо добавить связь:
 «192.168.1.36 → webtlo.local» (192.168.1.36 заменить на свой адрес).
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/14.bmp)
+![14](https://user-images.githubusercontent.com/36425649/78810102-91882a80-79d0-11ea-8e73-c09e4537858b.png)
 
 В любом случае IP-адреса, назначенные на вкладках «Сервер» и
 «Алиасы», должны совпадать!
 Нажимаем «Сохранить» и запускаем сервер.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/15.bmp)
+![15](https://user-images.githubusercontent.com/36425649/78810104-9220c100-79d0-11ea-828f-d513b6525b10.png)
 
 Для работы с web-TLO открываем в браузере страницу http://webtlo.local.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/16.bmp)
+![16](https://user-images.githubusercontent.com/36425649/78810410-fb083900-79d0-11ea-9d05-d3061a2f7398.png)
 
 ### Решение проблем ###
 
@@ -107,50 +107,49 @@ web-TLO просто нужен доступ с другого компьюте�
 Если какая-то программа занимает стандартные порты 80 или 443 и при
 запуске Open Server появляются ошибки:
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/17.bmp)
+![17](https://user-images.githubusercontent.com/36425649/78810414-fcd1fc80-79d0-11ea-85d6-6d27dac7c1cc.png)
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/18.bmp)
+![18](https://user-images.githubusercontent.com/36425649/78810419-fcd1fc80-79d0-11ea-87b8-f7e56d058ebf.png)
 
 То в настройках Open Server следует переопределить стандартные порты.
 Для этого открываем настройки Open Server, переходим на вкладку «Сервер» и
 выставляем параметры как на снимке.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/19.bmp)
+![19](https://user-images.githubusercontent.com/36425649/78810421-fd6a9300-79d0-11ea-9bc0-e59093e83459.png)
 
 Запускаем Open Server и открываем страницу с web-TLO, принудительно
 указывая номер порта http://webtlo.local:801, который ввели в настройках.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/20.bmp)
+![20](https://user-images.githubusercontent.com/36425649/78810423-fe032980-79d0-11ea-9861-b3089144f54e.png)
 
 #### Время в журнале отображается некорректно ####
 Если при работе web-TLO в журнале наблюдается «чехарда» со временем:
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/21.bmp)
+![21](https://user-images.githubusercontent.com/36425649/78810545-2a1eaa80-79d1-11ea-9318-b30646b9c170.png)
 
 Необходимо в настройках PHP указать корректный часовой пояс. Для
 этого откройте конфигурационный файл php.ini — Open Server → Дополнительно →
 Конфигурация → PHP-5.3 (вместо 5.3 может быть другая версия)вместо 5.3 может быть другая версия)
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/22.bmp)
+![22](https://user-images.githubusercontent.com/36425649/78810551-2be86e00-79d1-11ea-9e77-586bd0c3ecde.png)
 
 Добавьте в раздел [Date] необходимый [часовой пояс](https://www.php.net/manual/ru/timezones.php), например:
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/23.bmp)
+![23](https://user-images.githubusercontent.com/36425649/78810555-2c810480-79d1-11ea-9e7e-7d715969b7fc.png)
 
 Сохраните изменения в файле и перезапустите Open Server.
 
-![10000201000000ED0000014CBDE23B62EA77C87A](https://user-images.githubusercontent.com/32463123/78281741-d0773580-7523-11ea-911b-2c68ca60cd5c.png)
-
+![24](https://user-images.githubusercontent.com/36425649/78810557-2d199b00-79d1-11ea-990f-dbaf86f27b26.png)
 
 #### Файл `C:\Windows\system32\drivers\etc\hosts` недоступен для записи ####
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/25.bmp)
+![25](https://user-images.githubusercontent.com/36425649/78810559-2d199b00-79d1-11ea-9af3-eab2d9681f03.png)
 
 Если при запуске Open Server появляется такое сообщение, необходимо в
 настройках Open Server на вкладке «Сервер» установить галочку «Не вносить
 изменения в HOSTS файл».
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/26.bmp)
+![26](https://user-images.githubusercontent.com/36425649/78810562-2db23180-79d1-11ea-8b38-456355b0f2c5.png)
 
 Нажать кнопку «Сохранить» и внести необходимые изменения в файл
 HOSTS вручную. Для этого откройте командную строку от имени
@@ -160,4 +159,4 @@ HOSTS вручную. Для этого откройте командную ст
 
 После внесения всех изменений запустите Open Server.
 
-![](https://github.com/Teiwaze/WEBTLO-wiki/blob/master/27.bmp)
+![27](https://user-images.githubusercontent.com/36425649/78810564-2e4ac800-79d1-11ea-8562-6ae38e124f70.png)
