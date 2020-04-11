@@ -8,8 +8,7 @@
 предварительно выполнив `pkg update`:
 
 ```bash
-pkg install php70-{curl,extensions,gettext,mbstring} \
-mod_php70 apache24 unzip
+pkg install php70-{curl,extensions,gettext,mbstring} mod_php70 apache24 unzip
 ```
 Приводим к требуемому виду содержимое файла `/usr/local/etc/apache24/extra/httpd-vhosts.conf`:
 ```bash
