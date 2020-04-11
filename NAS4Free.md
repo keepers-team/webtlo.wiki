@@ -39,10 +39,10 @@ cat >> /usr/local/etc/apache24/httpd.conf << EOF
     DirectoryIndex index.php
 </IfModule>
 Include etc/apache24/extra/httpd-vhosts.conf
-<FilesMatch "\.php\$">
+<FilesMatch "\.php$">
     SetHandler application/x-httpd-php
 </FilesMatch>
-<FilesMatch "\.phps\$">
+<FilesMatch "\.phps$">
     SetHandler application/x-httpd-php-source
 </FilesMatch>
 Listen 803
