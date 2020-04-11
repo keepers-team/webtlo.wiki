@@ -19,8 +19,8 @@ cat > /usr/local/etc/apache24/extra/httpd-vhosts.conf <<EOF
 	<Directory /usr/local/www/apache24/data/webtlo.local>
 		AllowOverride All
 		Order allow,deny
-        Deny from all
-        Allow from 127.0.0.1
+		Deny from all
+		Allow from 127.0.0.1
 		Options -Indexes
 	</Directory>
 </VirtualHost>
