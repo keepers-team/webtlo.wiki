@@ -10,7 +10,7 @@
 
 ## Предварительная настройка
 
-Чтобы web-TLO мог работать с вашим торрент-клиентом, его сперва необходимо подготовить к этому:
+Чтобы web-TLO мог работать с вашим торрент-клиентом, его необходимо подготовить к этому:
 
 * [Deluge](https://github.com/berkut-174/webtlo/wiki/Deluge)
 * [KTorrent](https://github.com/berkut-174/webtlo/wiki/KTorrent)
