@@ -26,8 +26,7 @@
 * [Фильтрация раздач](https://github.com/berkut-174/webtlo/wiki/Topics-filtering)
 
 ## Решение проблем
-* [Обход блокировки на Windows](https://github.com/berkut-174/webtlo/wiki/Blocking-bypass-Widnows)
-* [Обход блокировки на Linux](https://github.com/berkut-174/webtlo/wiki/Blocking-bypass-Linux)
+* [Обход блокировки](https://github.com/berkut-174/webtlo/wiki/Blocking-bypass)
 * [Прочие рекомендации](https://github.com/berkut-174/webtlo/wiki/Other-recommendations)
 
 
