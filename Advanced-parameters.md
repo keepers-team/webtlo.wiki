@@ -42,4 +42,10 @@ api_timeout="40" ; по умолчанию: 20
 api_connecttimeout="40" ; по умолчанию: 20
 forum_timeout="40" ; по умолчанию: 20
 forum_connecttimeout="40" ; по умолчанию: 20
+
+; Настройте общие параметры
+; torrent_files_access_method - используемый URL при добавлении раздач в торрент-клиент
+; ("ip" - использовать в пути IP-адрес сервера, "hostname" - использовать имя хоста)
+[main]
+torrent_files_access_method="hostname" ; по умолчанию: "ip"
 ```
