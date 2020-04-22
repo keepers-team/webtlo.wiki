@@ -28,7 +28,7 @@
 ## Решение проблем
 * [Обход блокировки](https://github.com/berkut-174/webtlo/wiki/Blocking-bypass)
 * [Прочие рекомендации](https://github.com/berkut-174/webtlo/wiki/Other-recommendations)
-
+* [Сообщения об ошибках](https://github.com/berkut-174/webtlo/wiki/Common-error-messages)
 
 ## Разработка
 * [Стандарт оформления кода](https://github.com/berkut-174/webtlo/wiki/Coding-style)
