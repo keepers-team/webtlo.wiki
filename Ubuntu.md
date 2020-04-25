@@ -6,8 +6,7 @@
 
 Устанавливаем необходимые пакеты:
 ```
-apt install apache2 libapache2-mod-php php php-curl \
-php-mbstring php-sqlite3 php-xml php-xmlrpc unzip
+apt install apache2 libapache2-mod-php php php-curl php-mbstring php-sqlite3 php-xml php-xmlrpc unzip
 ```
 Скачиваем [архив](https://yadi.sk/d/XzUzKt1CJmdbdA) с web-TLO и распаковываем его в каталог `/var/www/`:
 
