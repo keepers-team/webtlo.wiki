@@ -11,7 +11,7 @@ php-mbstring php-sqlite3 php-xml php-xmlrpc unzip
 ```
 Скачиваем [архив](https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip) с web-TLO и распаковываем его в каталог `/var/www/`:
 
-`unzip web-TLO-1.0.0.2.zip -d /var/www/`
+`unzip webtlo.zip -d /var/www/`
 
 Создаём файл виртуального хоста:
 ```bash
