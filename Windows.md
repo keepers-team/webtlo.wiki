@@ -42,7 +42,7 @@
 
 ### Распаковка web-TLO ###
 Предварительно удаляем каталог `C:\OpenServer\domains\localhost\`.
-Скачиваем [архив](https://yadi.sk/d/XzUzKt1CJmdbdA) с web-TLO и распаковываем его в каталог `C:\OpenServer\domains\`
+Скачиваем [архив](https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip) с web-TLO и распаковываем его в каталог `C:\OpenServer\domains\`
 
 ![8](https://user-images.githubusercontent.com/36425649/78809915-4d952580-79d0-11ea-98ec-3c1eb9a5d7e8.png)
 
