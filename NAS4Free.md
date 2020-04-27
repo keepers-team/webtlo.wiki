@@ -55,7 +55,7 @@ EOF
 
 `reboot`
 
-Снова подключаемся по SSH, скачиваем [архив](https://yadi.sk/d/XzUzKt1CJmdbdA) с web-TLO и распаковываем его в каталог `/usr/local/www/apache24/data/`:
+Снова подключаемся по SSH, скачиваем [архив](https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip) с web-TLO и распаковываем его в каталог `/usr/local/www/apache24/data/`:
 
 `unzip web-TLO-1.0.0.2.zip -d /usr/local/www/apache24/data/`
 
