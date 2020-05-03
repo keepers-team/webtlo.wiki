@@ -84,4 +84,4 @@ suhosin.request.max_vars = 100000
 
 Открываем в браузере страницу http://webtlo.local.
 
-![1000020100000431000001D2FD687FA064007E5A](https://user-images.githubusercontent.com/32463123/78281047-c30d7b80-7522-11ea-902a-aee38b4a3274.png)
+![1](https://user-images.githubusercontent.com/1784545/80926837-49c3ab80-8da2-11ea-8d49-93175a998b95.jpg)
