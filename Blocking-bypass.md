@@ -36,10 +36,10 @@ systemctl enable --now tor.service
 
 В каталоге должны присутствовать две папки — «Data» и «Tor». Переходим в каталог «Tor» и запускаем файл «Tor.exe».
 
-![tor2](https://user-images.githubusercontent.com/36425649/78822354-9bffef80-79e3-11ea-86a9-2165d23e55cb.png)
+![tor2](https://user-images.githubusercontent.com/1784545/81106113-b0210900-8f1d-11ea-8bb1-b08ce2acda20.png)
 
 При этом откроется окно командной строки. Ожидаем пока произойдёт подключение к сети Tor. Об успешном подключение будет свидетельствовать надпись `Bootstrapped 100%: Done`. Когда подключение будет выполнено, сворачиваем окно и **НЕ** закрываем его на протяжении всей работы!
 
-![tor3](https://user-images.githubusercontent.com/36425649/78822355-9bffef80-79e3-11ea-8e83-55e2efcc487e.png)
+![tor3](https://user-images.githubusercontent.com/1784545/81106112-aeefdc00-8f1d-11ea-812e-7e26b39dfbfc.png)
 
 Для взаимодействия web-TLO с сетью Tor в настройках первого (см. [Прокси-сервер](https://github.com/berkut-174/webtlo/wiki/Proxy-server)) необходимо указать (настройки по умолчанию): тип прокси-сервера — «SOCKS4A», адрес — «localhost» и порт — «9050». Поля «логин» и «пароль» оставить пустыми.
