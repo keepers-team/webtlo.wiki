@@ -66,4 +66,4 @@ EOF
 
 Открываем в браузере страницу http://webtlo.local
 
-![1000020100000431000001D2FD687FA064007E5A](https://user-images.githubusercontent.com/32463123/78280705-2b0f9200-7522-11ea-998a-2192e4e22fa2.png)
+![1000020100000431000001D2FD687FA064007E5A](https://user-images.githubusercontent.com/1784545/81086181-d6847b80-8f00-11ea-8318-2849458b4078.png)
