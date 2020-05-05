@@ -1,5 +1,5 @@
 # Прокси сервер
-![manual](https://user-images.githubusercontent.com/1784545/78716956-7d88ee00-7928-11ea-9c5c-ff0d94af893f.jpg)
+![manual](https://user-images.githubusercontent.com/1784545/81105302-697edf00-8f1c-11ea-8d61-34018e5245f3.png)
 Прокси-сервер, например, можно использовать, если ваш провайдер блокирует доступ к ресурсам rutracker.org.
 > **ВНИМАНИЕ!** Прокси-сервер **НЕ** нужно включать без надобности! Лучше подберите рабочие адреса для форума и API (см. [Авторизация на форуме](https://github.com/berkut-174/webtlo/wiki/Authorization-forum)).  
 
