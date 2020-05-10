@@ -60,9 +60,10 @@ EOF
 Создаём каталог для пользовательских данных и задаём ему необходимые
 права доступа:
 
-`mkdir -p /var/www/webtlo.local/data`
-
-`chown www-data: -R /var/www/webtlo.local/data`
+```bash
+mkdir -p /var/www/webtlo.local/data
+chown www-data: -R /var/www/webtlo.local/data
+```
 
 Выполняем перезапуск сервиса apache2:
 
