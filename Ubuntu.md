@@ -12,7 +12,7 @@ php-mbstring php-sqlite3 php-xml php-xmlrpc unzip wget
 
 Скачиваем архив с web-TLO и распаковываем его в каталог `/var/www/`:
 
-> **ПРИМЕЧАНИЕ**. Также используйте эти команды, чтобы обновить web-TLO до актуальной версии
+> **ПРИМЕЧАНИЕ.** Используйте эти команды, чтобы обновить web-TLO до актуальной версии
 
 ```bash
 wget https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip
