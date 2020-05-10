@@ -7,11 +7,15 @@
 Устанавливаем необходимые пакеты:
 ```
 apt install apache2 libapache2-mod-php php php-curl \
-php-mbstring php-sqlite3 php-xml php-xmlrpc unzip
+php-mbstring php-sqlite3 php-xml php-xmlrpc unzip wget
 ```
 Скачиваем [архив](https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip) с web-TLO и распаковываем его в каталог `/var/www/`:
 
-`unzip webtlo.zip -d /var/www/`
+```bash
+wget https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip
+unzip webtlo.zip -d /var/www/
+rm -f webtlo.zip
+```
 
 Создаём файл виртуального хоста:
 ```bash
