@@ -62,7 +62,7 @@ EOF
 
 Выполняем перезапуск сервиса apache2:
 
-`service apache2 restart`
+`systemctl restart apache2.service`
 
 Открываем в браузере страницу http://webtlo.local
 
