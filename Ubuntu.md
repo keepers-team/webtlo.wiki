@@ -34,7 +34,7 @@ cat > /etc/apache2/sites-available/webtlo.local.conf <<EOF
 </VirtualHost>
 EOF
 ```
-> ВНИМАНИЕ! Если необходимо, добавьте после _Require local_ новой
+> **ВНИМАНИЕ!** Если необходимо, добавьте после _Require local_ новой
 > строкой список IP-адресов, которым разрешён доступ к web-TLO, например,
 > _Require ip 192.168.1.33 192.168.1.36_, либо предоставьте доступ всем
 > _— Require all granted._
