@@ -43,7 +43,7 @@
 | ![05](https://user-images.githubusercontent.com/1829509/81923832-b129f880-95f7-11ea-8437-d86edd5c93d2.png) | добавить выбранные раздачи в торрент-клиент
 | ![06](https://user-images.githubusercontent.com/1829509/81923852-b71fd980-95f7-11ea-9279-9b47c2b552da.png) | скачать торрент-файлы выбранных раздач
 | ![07](https://user-images.githubusercontent.com/1829509/81923865-b9823380-95f7-11ea-912d-c04ed31b82e9.png) | скачать торрент-файлы выбранных раздач с заменой пасскей
-| ![08](https://user-images.githubusercontent.com/1829509/81923871-bb4bf700-95f7-11ea-9296-847acca878cf.png) | включить выделенные раздачи в «чёрный» список
+| ![08](https://user-images.githubusercontent.com/1829509/81923871-bb4bf700-95f7-11ea-9296-847acca878cf.png) | включить/исключить выделенные раздачи в «чёрный» список
 | ![09](https://user-images.githubusercontent.com/1829509/81923875-bdae5100-95f7-11ea-90c2-419768ab2611.png) | установить метку для выбранных раздач в торрент-клиенте
 | ![10](https://user-images.githubusercontent.com/1829509/81923882-bf781480-95f7-11ea-8fa9-9e100ba4375b.png) | запустить выбранные раздачи в торрент-клиенте
 | ![11](https://user-images.githubusercontent.com/1829509/81923889-c2730500-95f7-11ea-8b88-86e2fa64c7b5.png) | остановить выбранные раздачи в торрент-клиенте
