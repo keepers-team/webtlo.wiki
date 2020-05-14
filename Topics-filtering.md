@@ -2,7 +2,7 @@
 
 Пожалуй основной функционал web-TLO заключается в фильтрации раздач — по количеству сидов, статусам раздач и прочим критериям. Сам фильтр расположен на вкладке «Главная».
 
-![filter](https://user-images.githubusercontent.com/1829509/81906569-e4f92400-95df-11ea-86ca-7381ef081585.png)
+![window_main](https://user-images.githubusercontent.com/1829509/81906569-e4f92400-95df-11ea-86ca-7381ef081585.png)
 
 Эта страница состоит из трёх основных блоков:
 
@@ -48,9 +48,9 @@
 | ![10](https://user-images.githubusercontent.com/1829509/81923882-bf781480-95f7-11ea-8fa9-9e100ba4375b.png) | запустить выбранные раздачи в торрент-клиенте
 | ![11](https://user-images.githubusercontent.com/1829509/81923889-c2730500-95f7-11ea-8b88-86e2fa64c7b5.png) | остановить выбранные раздачи в торрент-клиенте
 | ![12](https://user-images.githubusercontent.com/1829509/81923894-c4d55f00-95f7-11ea-94c8-b9245a821346.png) | удалить выбранные раздачи в торрент-клиенте
-| ![update](https://user-images.githubusercontent.com/1829509/81923899-c737b900-95f7-11ea-9d9d-e964286c500e.png) | 
-| ![reports](https://user-images.githubusercontent.com/1829509/81923930-d4ed3e80-95f7-11ea-843b-31bfb2e68e30.png) | 
-| ![control](https://user-images.githubusercontent.com/1829509/81923936-d7e82f00-95f7-11ea-9630-bf77bb6d6fae.png) | 
+| ![update_info](https://user-images.githubusercontent.com/1829509/81923899-c737b900-95f7-11ea-9d9d-e964286c500e.png) | 
+| ![send_reports](https://user-images.githubusercontent.com/1829509/81923930-d4ed3e80-95f7-11ea-843b-31bfb2e68e30.png) | 
+| ![topics_control](https://user-images.githubusercontent.com/1829509/81923936-d7e82f00-95f7-11ea-9630-bf77bb6d6fae.png) | 
 
 ## Параметры фильтра
 
