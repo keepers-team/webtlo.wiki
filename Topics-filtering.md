@@ -48,13 +48,24 @@
 | ![10](https://user-images.githubusercontent.com/1829509/81923882-bf781480-95f7-11ea-8fa9-9e100ba4375b.png) | запустить выбранные раздачи в торрент-клиенте
 | ![11](https://user-images.githubusercontent.com/1829509/81923889-c2730500-95f7-11ea-8b88-86e2fa64c7b5.png) | остановить выбранные раздачи в торрент-клиенте
 | ![12](https://user-images.githubusercontent.com/1829509/81923894-c4d55f00-95f7-11ea-94c8-b9245a821346.png) | удалить выбранные раздачи в торрент-клиенте
-| ![update_info](https://user-images.githubusercontent.com/1829509/81923899-c737b900-95f7-11ea-9d9d-e964286c500e.png) | 
-| ![send_reports](https://user-images.githubusercontent.com/1829509/81923930-d4ed3e80-95f7-11ea-843b-31bfb2e68e30.png) | 
-| ![topics_control](https://user-images.githubusercontent.com/1829509/81923936-d7e82f00-95f7-11ea-9630-bf77bb6d6fae.png) | 
+| ![update_info](https://user-images.githubusercontent.com/1829509/81923899-c737b900-95f7-11ea-9d9d-e964286c500e.png) | обновить сведения о раздачах
+| ![send_reports](https://user-images.githubusercontent.com/1829509/81923930-d4ed3e80-95f7-11ea-843b-31bfb2e68e30.png) | выполнить отправку отчётов (списков хранимого) на форум
+| ![topics_control](https://user-images.githubusercontent.com/1829509/81923936-d7e82f00-95f7-11ea-9630-bf77bb6d6fae.png) | провести регулировку раздач в торрент-клиентах
 
 ## Параметры фильтра
 
-
+| Параметр | Описание |
+|:---:|:---|
+| ![status_torrent_client](https://user-images.githubusercontent.com/1829509/81932372-27812780-9605-11ea-8724-d540a5cf276f.png) | статусы раздач в торрент-клиентах
+| ![sort](https://user-images.githubusercontent.com/1829509/81932375-294aeb00-9605-11ea-86e1-4ae20d5f1346.png) | варианты и направление сортировки раздач
+| ![status_tracker](https://user-images.githubusercontent.com/1829509/81932381-2cde7200-9605-11ea-9feb-5c985ce0fdd5.png) | статусы раздач на трекере
+| ![priority](https://user-images.githubusercontent.com/1829509/81932384-2d770880-9605-11ea-8f15-c270d8edb530.png) | приоритеты раздач на трекере
+| ![seeders_period](https://user-images.githubusercontent.com/1829509/81932388-2e0f9f00-9605-11ea-9ad9-1a98b83c65f8.png) | использовать данные о сидах за указанный период (при их наличии в локальной базе данных)
+| ![accumulation_seeders](https://user-images.githubusercontent.com/1829509/81933028-1edd2100-9606-11ea-9748-b06ad8ef1a27.png) | отображать раздачи, для которых в локальной базе данных содержатся сведения о сидах за весь указанный период
+| ![reg_date_before](https://user-images.githubusercontent.com/1829509/81932390-2e0f9f00-9605-11ea-93dd-0e42ad07aca2.png) | 
+| ![phrase](https://user-images.githubusercontent.com/1829509/81932393-2ea83580-9605-11ea-85b4-0f6554f994ea.png) | 
+| ![seeders](https://user-images.githubusercontent.com/1829509/81932396-2ea83580-9605-11ea-9bc7-e24a6557544e.png) | 
+| ![is_keepers](https://user-images.githubusercontent.com/1829509/81933030-1f75b780-9606-11ea-80be-3a83d175ec2f.png) | отображать раздачи на которых есть, либо наоборот нет хранителей
 
 ## Список раздач
 
