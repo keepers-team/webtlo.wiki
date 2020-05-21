@@ -1,6 +1,6 @@
 # Авторизация на форуме
 
-![Authorization section](https://user-images.githubusercontent.com/1829509/82585497-84558280-9baf-11ea-8152-6322e4afe5b5.png)
+![Authorization settings](https://user-images.githubusercontent.com/1829509/82585497-84558280-9baf-11ea-8152-6322e4afe5b5.png)
 
 Выбираем в выпадающем списке предпочитаемые адреса для форума и API. Рекомендуется выбрать адреса с HTTPS, например, https://rutracker.org и https://api.t-ru.org.  
 Для проверки доступности форума и API предназначена кнопка «Проверить доступ».  
