@@ -81,7 +81,7 @@ web-TLO просто нужен доступ с другого компьюте�
 
 ![15](https://user-images.githubusercontent.com/1784545/81086178-d6847b80-8f00-11ea-94c8-9cb2bc7819c1.png)
 
-Для работы с web-TLO открываем в браузере страницу http://webtlo.local.
+Для работы с web-TLO открываем в браузере страницу http://webtlo.local
 
 ![16](https://user-images.githubusercontent.com/1784545/81086181-d6847b80-8f00-11ea-8318-2849458b4078.png)
 
