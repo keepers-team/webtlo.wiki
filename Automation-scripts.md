@@ -23,7 +23,7 @@
 Сформируйте файл `/etc/cron.d/webtlo`:
 
 ```bash
-cat > etc/cron.d/webtlo << EOF
+cat > /etc/cron.d/webtlo << EOF
 10 * * * * root /usr/bin/php /var/www/webtlo.local/cron/update.php
 20 1 */7 * * root /usr/bin/php /var/www/webtlo.local/cron/keepers.php
 */15 * * * * root /usr/bin/php /var/www/webtlo.local/cron/control.php
