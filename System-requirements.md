@@ -9,6 +9,7 @@
 
 Для корректной работы необходимы следующие расширения PHP:
 * [cURL](https://www.php.net/manual/ru/curl.installation.php)
+* [JSON](https://www.php.net/manual/ru/intro.json.php)
 * [SQLite (PDO)](https://www.php.net/manual/ru/sqlite.installation.php)
 * [DOM/XML](https://www.php.net/manual/ru/dom.installation.php)
 * [mbstring](https://www.php.net/manual/ru/mbstring.installation.php)
