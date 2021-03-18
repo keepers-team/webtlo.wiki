@@ -1,8 +1,8 @@
 На примере дистрибутива **Debian 10.8 (Buster)**.
 
-Логинимся под root, или получаем права root, если ваш пользователь есть в /etc/sudoers:
+Получаем права root:
 
-`sudo su`
+`sudo -i`
 
 Устанавливаем необходимые пакеты:
 ```
@@ -22,8 +22,8 @@ rm -f webtlo.zip
 
 Создаём файл виртуального хоста:
 ```bash
-cat > /etc/apache2/sites-enabled/webtlo.local.conf <<EOF
-<VirtualHost *:8080>
+cat > /etc/apache2/sites-available/webtlo.local.conf <<EOF
+<VirtualHost *:80>
 	ServerName webtlo.local
 	DocumentRoot /var/www/webtlo.local
 	<Directory /var/www/webtlo.local>
@@ -39,6 +39,13 @@ EOF
 > _Require ip 192.168.1.33 192.168.1.36_, либо предоставьте доступ всем
 > _— Require all granted._
 
+Выключаем хост по умолчанию:
+
+`a2dissite 000-default`
+
+Включаем хост webtlo.local:
+
+`a2ensite webtlo.local`
 
 Включаем поддержку PHP в apache2:
 
@@ -62,4 +69,6 @@ install -m 750 -o www-data -g www-data -d /var/www/webtlo.local/data
 
 `systemctl restart apache2.service`
 
-Открываем в браузере страницу http://webtlo.local:8080
+Открываем в браузере страницу http://webtlo.local
+
+![1000020100000431000001D2FD687FA064007E5A](https://user-images.githubusercontent.com/1784545/81086181-d6847b80-8f00-11ea-8318-2849458b4078.png)
