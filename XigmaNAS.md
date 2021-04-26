@@ -62,13 +62,13 @@ echo 'apache24_enable="YES"' >> /etc/rc.conf
 reboot
 ```
 
-Снова подключаемся по SSH, скачиваем архив с web-TLO и распаковываем его в каталог `/usr/local/www/apache24/data/`:
+Снова подключаемся по SSH, скачиваем архив с web-TLO и распаковываем его в каталог `/usr/local/www/apache24/`:
 
 > **ПРИМЕЧАНИЕ.** Также используйте эти команды, чтобы обновить web-TLO до актуальной версии
 
 ```bash
 wget https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip
-unzip -o webtlo.zip -d /usr/local/www/apache24/data/
+unzip -o webtlo.zip -d /usr/local/www/apache24/
 rm -f webtlo.zip
 ```
 
