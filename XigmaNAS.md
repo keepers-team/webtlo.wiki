@@ -16,8 +16,8 @@ pkg install php74-{curl,extensions,gettext,mbstring,intl} mod_php74 apache24 unz
 cat > /usr/local/etc/apache24/extra/httpd-vhosts.conf <<EOF
 <VirtualHost *:803>
     ServerName webtlo.local
-    DocumentRoot /usr/local/www/apache24/data/webtlo.local
-    <Directory /usr/local/www/apache24/data/webtlo.local>
+    DocumentRoot /usr/local/www/apache24/webtlo.local
+    <Directory /usr/local/www/apache24/webtlo.local>
         AllowOverride All
         Require local
         Options -Indexes
@@ -75,15 +75,15 @@ rm -f webtlo.zip
 Изменяем права на каталог с дистрибутивом web-TLO:
 
 ```bash
-chown -R root: /usr/local/www/apache24/data/webtlo.local
+chown -R root: /usr/local/www/apache24/webtlo.local
 ```
 
 Создаём каталог для пользовательских данных и задаём ему необходимые
 права доступа:
 
 ```bash
-mkdir -p /usr/local/www/apache24/data/webtlo.local/data
-chown -R www:www /usr/local/www/apache24/data/webtlo.local/data
+mkdir -p /usr/local/www/apache24/webtlo.local/data
+chown -R www:www /usr/local/www/apache24/webtlo.local/data
 ```
 
 Выполняем перезапуск сервиса apache2:
