@@ -15,13 +15,13 @@ pkg install php74-{curl,extensions,gettext,mbstring,intl} mod_php74 apache24 unz
 ```bash
 cat > /usr/local/etc/apache24/extra/httpd-vhosts.conf <<EOF
 <VirtualHost *:803>
-	ServerName webtlo.local
-	DocumentRoot /usr/local/www/apache24/data/webtlo.local
-	<Directory /usr/local/www/apache24/data/webtlo.local>
-		AllowOverride All
-		Require local
-		Options -Indexes
-	</Directory>
+    ServerName webtlo.local
+    DocumentRoot /usr/local/www/apache24/data/webtlo.local
+    <Directory /usr/local/www/apache24/data/webtlo.local>
+        AllowOverride All
+        Require local
+        Options -Indexes
+    </Directory>
 </VirtualHost>
 EOF
 ```
