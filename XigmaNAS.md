@@ -7,7 +7,7 @@
 Подключаемся по SSH и устанавливаем необходимые пакеты:
 
 ```bash
-pkg install php74-{curl,extensions,gettext,mbstring,intl} mod_php74 apache24 unzip wget
+pkg install php74-{curl,extensions,gettext,mbstring,intl,bcmath} mod_php74 apache24 unzip wget
 ```
 
 Приводим к требуемому виду содержимое файла `/usr/local/etc/apache24/extra/httpd-vhosts.conf`:
