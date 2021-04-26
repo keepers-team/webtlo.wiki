@@ -1,4 +1,4 @@
-Все процедуры выполнялись на дистрибутиве [XigmaNAS 12.2.0.4.8311](https://sourceforge.net/projects/xigmanas/files/XigmaNAS-12.2.0.4/12.2.0.4.8311/XigmaNAS-x64-LiveCD-12.2.0.4.8311.iso/download).
+Все процедуры выполнялись на дистрибутиве [XigmaNAS 12.2.0.4.8311](https://sourceforge.net/projects/xigmanas/files/XigmaNAS-12.2.0.4/12.2.0.4.8311/XigmaNAS-x64-LiveCD-12.2.0.4.8311.iso/download)
 
 Установка проводилась в режиме `«Install 'Full' OS/MBR on HDD/SSD + DATA/SWAP (For Expert)».`
 Размеры корневого раздела — 10240, файла подкачки — по умолчанию.
@@ -7,7 +7,7 @@
 Подключаемся по SSH и устанавливаем необходимые пакеты:
 
 ```bash
-pkg install php74-{curl,extensions,gettext,mbstring} mod_php74 apache24 unzip wget
+pkg install php74-{curl,extensions,gettext,mbstring,intl} mod_php74 apache24 unzip wget
 ```
 
 Приводим к требуемому виду содержимое файла `/usr/local/etc/apache24/extra/httpd-vhosts.conf`:
@@ -19,18 +19,17 @@ cat > /usr/local/etc/apache24/extra/httpd-vhosts.conf <<EOF
 	DocumentRoot /usr/local/www/apache24/data/webtlo.local
 	<Directory /usr/local/www/apache24/data/webtlo.local>
 		AllowOverride All
-		Order allow,deny
-		Deny from all
-		Allow from 127.0.0.1
+		Require local
 		Options -Indexes
 	</Directory>
 </VirtualHost>
 EOF
 ```
 
-> **ВНИМАНИЕ!** В конец строки _Allow from 127.0.0.1_ допишите через
-> пробел список IP-адресов, которым разрешён доступ к web-TLO, например,
-> _Allow from 127.0.0.1 192.168.1.33 192.168.1.36_.
+> **ВНИМАНИЕ!** Если необходимо, добавьте после _Require local_ новой
+> строкой список IP-адресов, которым разрешён доступ к web-TLO, например,
+> _Require ip 192.168.1.33 192.168.1.36_, либо предоставьте доступ всем
+> _— Require all granted._
 
 
 Добавляем в конец файла `/usr/local/etc/apache24/httpd.conf`:
@@ -50,15 +49,16 @@ Include etc/apache24/extra/httpd-vhosts.conf
 Listen 803
 EOF
 ```
+
 Добавляем apache24 в автозапуск:
 
 ```bash
 echo 'apache24_enable="YES"' >> /etc/rc.conf
 ```
 
-Перезагружаемся...:
+Перезагружаемся:
 
-``bash
+```bash
 reboot
 ```
 
@@ -83,7 +83,7 @@ chown -R root: /usr/local/www/apache24/data/webtlo.local
 
 ```bash
 mkdir -p /usr/local/www/apache24/data/webtlo.local/data
-chown -R www: /usr/local/www/apache24/data/webtlo.local/data
+chown -R www:www /usr/local/www/apache24/data/webtlo.local/data
 ```
 
 Выполняем перезапуск сервиса apache2:
