@@ -13,6 +13,7 @@
 * [NAS4Free](https://github.com/berkut-174/webtlo/wiki/NAS4Free)
 * [OpenMediaVault](https://github.com/berkut-174/webtlo/wiki/OpenMediaVault)
 * [Debian](https://github.com/berkut-174/webtlo/wiki/Debian)
+* [XigmaNAS](https://github.com/berkut-174/webtlo/wiki/XigmaNAS)
 
 ## Описание настроек
 * [Авторизация на форуме](https://github.com/berkut-174/webtlo/wiki/Authorization-forum)
