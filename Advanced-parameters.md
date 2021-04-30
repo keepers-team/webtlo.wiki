@@ -40,10 +40,12 @@ auto_clear_messages="1" ; по умолчанию: 0
 ; forum_timeout - максимально позволенное количество секунд для выполнения cURL-функции при работе с форумом
 ; forum_connecttimeout - количество секунд ожидания при попытке соединения с форумом
 [curl_setopt]
-api_timeout="40" ; по умолчанию: 20
-api_connecttimeout="40" ; по умолчанию: 20
-forum_timeout="40" ; по умолчанию: 20
-forum_connecttimeout="40" ; по умолчанию: 20
+api_timeout="60" ; по умолчанию: 40
+api_connecttimeout="60" ; по умолчанию: 40
+forum_timeout="60" ; по умолчанию: 40
+forum_connecttimeout="60" ; по умолчанию: 40
+torrent_client_timeout="60" ; по умолчанию: 40
+torrent_client_connecttimeout="60" ; по умолчанию: 40
 
 ; Настройте общие параметры
 [main]
