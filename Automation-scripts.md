@@ -42,7 +42,7 @@ EOF
 
 ```bash
 cat >> /etc/cron.d/webtlo <<EOF
-30 * * * * root /usr/bin/php /var/www/webtlo.local/cron/control.php
+*/30 * * * * root /usr/bin/php /var/www/webtlo.local/cron/control.php
 EOF
 ```
 
@@ -85,7 +85,7 @@ EOF
 
 При **необходимости** добавьте дополнительные скрипты, например, для регулировки раздач:
 
-* `control.php` — каждые 30 минут `(30 * * * * )`
+* `control.php` — каждые 30 минут `(*/30 * * * * )`
 
 Вы можете использовать своё расписание для запуска каждого скрипта, а ненужные скрипты исключить из списка.
 
