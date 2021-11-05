@@ -13,7 +13,7 @@ cd webtlo
 Создаем Dockerfile:
 
 ```
-cat <<EOT >> greetings.txt
+cat <<EOT >> Dockerfile
 FROM php:7.2-apache
 COPY webtlo.local/ /var/www/html/
 EOT
