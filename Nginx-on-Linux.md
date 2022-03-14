@@ -31,6 +31,10 @@ EOF
 
 service nginx reload
 ```
+Замечания:
+- Пакет `nginx-light` тянет меньше зависимостей в отличие от `nginx`, но может отсутствовать в некоторых дистрибутивах.
+- порт веб-сервера (8088) устанавливается в строке `listen 8088 default_server;`
+- `fastcgi_read_timeout 600s` нужен для выполнения тяжелых операций по обновлению списков из нескольких разделов
 
 Установим/обновим релизную версию WebTLO:
 ```sh
@@ -42,4 +46,4 @@ install -m 775 -o www-data -g www-data -d /var/www/webtlo.local/data
 
 Для использования последней версии из репозитория можно использовать `https://github.com/berkut-174/webtlo/archive/refs/heads/master.zip` (внимание, там отличается имя папки)
 
-Готово, можно заходить на http://localhost:8088 или http://ip:8088 (порт задается в файле /etc/nginx/sites-enabled/tlo.cfg в параметре listen)
+Готово, можно заходить на http://localhost:8088 или http://ip:8088
