@@ -15,6 +15,7 @@
 * [OpenMediaVault](https://github.com/berkut-174/webtlo/wiki/OpenMediaVault)
 * [Debian](https://github.com/berkut-174/webtlo/wiki/Debian)
 * [XigmaNAS](https://github.com/berkut-174/webtlo/wiki/XigmaNAS)
+* [Arch + Nginx](https://github.com/berkut-174/webtlo/wiki/Arch-%D0%B8-Nginx)
 
 ## Описание настроек
 * [Авторизация на форуме](https://github.com/berkut-174/webtlo/wiki/Authorization-forum)
