@@ -4,6 +4,8 @@
 sudo pacman -S nginx php-fpm php-sqlite
 ```
 
+***
+
 **Скачиваем архив с web-TLO и распаковываем его** в каталог `/var/www/`:
 
 > **ПРИМЕЧАНИЕ.** Используйте эти команды, чтобы обновить web-TLO до актуальной версии
@@ -14,7 +16,10 @@ sudo unzip -o webtlo.zip -d /var/www/
 rm -f webtlo.zip
 ```
 
-Редактируем `/etc/nginx/nginx.conf` для использования сторонних конфигов
+***
+
+
+**Включаем чтение сторонних конфигов** в `/etc/nginx/nginx.conf` 
 
 ```bash
 sudo nano /etc/nginx/nginx.conf
