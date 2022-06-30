@@ -23,9 +23,9 @@ sudo nano /etc/nginx/nginx.conf
 добавляем строку _include conf.d/*.conf;_
 
 чтобы конец конфига выглядел так:
-`    #}`
-`include conf.d/*.conf;`
-`}`
+`    #}
+include conf.d/*.conf;
+}`
 
 > **ПРИМЕЧАНИЕ.** сменить юзера и группу по умолчанию 
 `user пользователь группа;` # например http
