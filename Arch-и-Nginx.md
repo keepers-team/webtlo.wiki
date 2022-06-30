@@ -37,19 +37,21 @@ sudo nano /etc/nginx/conf.d/webtlo.conf
 ```
 
 Вписываем в конфиг:
-`server {`
-        `listen 8099;`
-        `server_name _;`
-        `# Путь к папке с кодом`
-        `root /var/www/webtlo.local/;`
-        `index index.php;`
-        `# Обработка php файлов с помощью fpm`
-        `location ~ \.php$ {`
-                `try_files $uri =404;`
-                `include /etc/nginx/fastcgi.conf;`
-                `fastcgi_pass unix:/run/php-fpm/php-fpm.sock;`
-                `}`
-    `}`
+```bash
+server {
+        listen 8099;
+        server_name _;
+        # Путь к папке с кодом
+        root /var/www/webtlo.local/;
+        index index.php;
+        # Обработка php файлов с помощью fpm
+        location ~ \.php$ {
+                try_files $uri =404;
+                include /etc/nginx/fastcgi.conf;
+                fastcgi_pass unix:/run/php-fpm/php-fpm.sock;
+                }
+    }
+```
 
 Сохраняем и выходим _Ctrl+X_
 
