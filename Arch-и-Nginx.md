@@ -95,7 +95,7 @@ sudo chown http: -R /var/www/webtlo.local/data
 ``` 
 *в случае если вашим юзером для nginx указан http
 
-**Включаем автозагрузку служб и запускаем их: **
+**Включаем автозагрузку служб и запускаем их:**
 
 ```bash
 sudo systemctl enable nginx.service php-fpm.service
