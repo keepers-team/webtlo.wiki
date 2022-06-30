@@ -31,7 +31,7 @@ sudo nano /etc/nginx/nginx.conf
 
 например `www`, по умолчанию может быть `http`
 
-Создаём новый отдельный конфиг для WebTLO:
+**Создаём новый отдельный конфиг для WebTLO:**
 
 ```bash
 sudo nano /etc/nginx/conf.d/webtlo.conf
