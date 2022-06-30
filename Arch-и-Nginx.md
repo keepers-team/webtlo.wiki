@@ -31,6 +31,12 @@ sudo nano /etc/nginx/nginx.conf
 
 например `www`, по умолчанию может быть `http`
 
+Сохраняем и выходим _Ctrl+X_
+
+
+***
+
+
 **Создаём новый отдельный конфиг для WebTLO:**
 
 ```bash
@@ -67,6 +73,9 @@ sudo nano /etc/php/php.ini
 Ищем и расскоментируем `;extension=sqlite3` 
 
 Сохраняем и выходим _Ctrl+X_
+
+***
+
 
 Добавляем в файл `/etc/hosts`
 
