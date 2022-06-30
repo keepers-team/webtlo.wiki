@@ -6,9 +6,11 @@
 
 > **ПРИМЕЧАНИЕ.** Используйте эти команды, чтобы обновить web-TLO до актуальной версии
 
-`wget https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip`
-`sudo unzip -o webtlo.zip -d /var/www/`
-`rm -f webtlo.zip`
+```bash
+wget https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip
+unzip -o webtlo.zip -d /var/www/
+rm -f webtlo.zip
+```
 
 Редактируем _/etc/nginx/nginx.conf_ для использования сторонних конфигов
 
