@@ -23,6 +23,7 @@ sudo nano /etc/nginx/nginx.conf
 добавляем строку _include conf.d/*.conf;_
 
 чтобы конец конфига выглядел так:
+
 ![изображение](https://user-images.githubusercontent.com/54148165/176678865-b7fbfd4b-3eac-4af1-a0b2-7e8c7f6fa3e1.png)
 
 
