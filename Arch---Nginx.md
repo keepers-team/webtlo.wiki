@@ -1,0 +1,77 @@
+Устанавливаем пакеты:
+
+`sudo pacman -S nginx php-fpm php-sqlite`
+
+Скачиваем архив с web-TLO и распаковываем его в каталог _/var/www/_:
+
+> **ПРИМЕЧАНИЕ.** Используйте эти команды, чтобы обновить web-TLO до актуальной версии
+
+`wget https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip`
+`sudo unzip -o webtlo.zip -d /var/www/`
+`rm -f webtlo.zip`
+
+Редактируем _/etc/nginx/nginx.conf_ для использования сторонних конфигов
+
+`sudo nano /etc/nginx/nginx.conf`
+
+добавляем строку _include conf.d/*.conf;_
+
+чтобы конец конфига выглядел так:
+`    #}`
+`include conf.d/*.conf;`
+`}`
+
+> **ПРИМЕЧАНИЕ.** сменить юзера и группу по умолчанию 
+`user пользователь группа;` # например http
+
+Создаём новый отдельный конфиг для WebTLO:
+
+`sudo nano /etc/nginx/conf.d/webtlo.conf`
+
+Вписываем в конфиг:
+`server {`
+        `listen 8099;`
+        `server_name _;`
+        `# Путь к папке с кодом`
+        `root /var/www/webtlo.local/;`
+        `index index.php;`
+        `# Обработка php файлов с помощью fpm`
+        `location ~ \.php$ {`
+                `try_files $uri =404;`
+                `include /etc/nginx/fastcgi.conf;`
+                `fastcgi_pass unix:/run/php-fpm/php-fpm.sock;`
+                `}`
+    `}`
+
+Сохраняем и выходим _Ctrl+X_
+
+Редактируем конфиг PHP:
+
+`sudo nano /etc/php/php.ini`
+
+Ищем и расскоментируем `;extension=sqlite3` 
+
+Сохраняем и выходим _Ctrl+X_
+
+Добавляем в файл _/etc/hosts_ 
+
+`sudo nano /etc/hosts`
+
+новой строкой новый хост:
+
+`127.0.0.1 webtlo.local`
+
+Создаём каталог для пользовательских данных и задаём ему необходимые права доступа:
+
+`sudo mkdir -p /var/www/webtlo.local/data`
+`sudo chown http: -R /var/www/webtlo.local/data` #в случае если вашим юзером для nginx указан http
+
+Включаем автозагрузку служб и запускаем их: 
+
+`sudo systemctl enable nginx.service php-fpm.service`
+`sudo systemctl start nginx.service php-fpm.service`
+
+Открываем в браузере страницу http://webtlo.local/
+
+![изображение](https://user-images.githubusercontent.com/54148165/176675025-41db14f3-e8f5-4f75-8199-0f5592e61fbb.png)
+
