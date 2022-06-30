@@ -10,7 +10,7 @@ sudo pacman -S nginx php-fpm php-sqlite
 
 ```bash
 wget https://github.com/berkut-174/webtlo/releases/latest/download/webtlo.zip
-unzip -o webtlo.zip -d /var/www/
+sudo unzip -o webtlo.zip -d /var/www/
 rm -f webtlo.zip
 ```
 
