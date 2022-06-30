@@ -1,7 +1,6 @@
 Устанавливаем пакеты:
 
-```bash
-sudo pacman -S nginx php-fpm php-sqlite```
+```sudo pacman -S nginx php-fpm php-sqlite```
 
 Скачиваем архив с web-TLO и распаковываем его в каталог _/var/www/_:
 
