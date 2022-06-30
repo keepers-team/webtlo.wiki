@@ -20,7 +20,7 @@ rm -f webtlo.zip
 sudo nano /etc/nginx/nginx.conf
 ```
 
-добавляем строку _include conf.d/*.conf;_
+добавляем строку _include conf.d/*.conf;_ после последнего конфига, но перед последней скобой
 
 чтобы конец конфига выглядел так:
 
