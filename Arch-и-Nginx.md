@@ -77,15 +77,19 @@ sudo nano /etc/php/php.ini
 ***
 
 
-Добавляем в файл `/etc/hosts`
+**Добавляем хост в файл** `/etc/hosts`
 
 ```bash
 sudo nano /etc/hosts
 ```
 
-новой строкой новый хост:
+новой строкой:
 
 `127.0.0.1 webtlo.local`
+
+
+***
+
 
 **Создаём каталог для пользовательских данных и задаём ему необходимые права доступа:**
 
@@ -94,6 +98,10 @@ sudo mkdir -p /var/www/webtlo.local/data
 sudo chown http: -R /var/www/webtlo.local/data
 ``` 
 *в случае если вашим юзером для nginx указан http
+
+
+***
+
 
 **Включаем автозагрузку служб и запускаем их:**
 
