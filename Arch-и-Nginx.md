@@ -78,7 +78,7 @@ sudo nano /etc/hosts
 
 `127.0.0.1 webtlo.local`
 
-Создаём каталог для пользовательских данных и задаём ему необходимые права доступа:
+**Создаём каталог для пользовательских данных и задаём ему необходимые права доступа:**
 
 ```bash
 sudo mkdir -p /var/www/webtlo.local/data
@@ -86,12 +86,16 @@ sudo chown http: -R /var/www/webtlo.local/data
 ``` 
 *в случае если вашим юзером для nginx указан http
 
-Включаем автозагрузку служб и запускаем их: 
+**Включаем автозагрузку служб и запускаем их: **
 
 ```bash
 sudo systemctl enable nginx.service php-fpm.service
 sudo systemctl start nginx.service php-fpm.service
 ```
+
+
+***
+
 
 Открываем в браузере страницу http://webtlo.local/
 
