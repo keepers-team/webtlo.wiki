@@ -76,7 +76,7 @@ server {
 sudo nano /etc/php/php.ini
 ```
 
-Ищем и расскоментируем `;extension=sqlite3` 
+Ищем и расскоментируем `;extension=sqlite3` и `;extension=pdo_sqlite`
 
 Сохраняем и выходим _Ctrl+X_
 
