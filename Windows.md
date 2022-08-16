@@ -1,8 +1,8 @@
-Для запуска web-TLO под управлением ОС Windows рекомендуется использовать WAMP платформу [Open Server](https://ospanel.io/)
+Для запуска web-TLO под управлением ОС Windows рекомендуется использовать WAMP платформу [Open Server Panel](https://ospanel.io/).
 
-Скачиваем дистрибутив с сайта [Open Server](https://ospanel.io/download/), либо берём [здесь](https://cloud.mail.ru/public/GeiW/nZxz2WxaC).
+Скачиваем дистрибутив с сайта [Open Server Panel](https://ospanel.io/download/), либо берём [здесь](https://cloud.mail.ru/public/GeiW/nZxz2WxaC).
 
-### Установка Open Server
+### Установка Open Server Panel
 
 Запускаем скачанный файл установщика.
 
@@ -59,7 +59,7 @@
 
 ![13](https://user-images.githubusercontent.com/1784545/81086166-d4222180-8f00-11ea-8b3d-65e6f939bef9.png)
 
-### Настройка Open Server
+### Настройка Open Server Panel
 
 Запускаем Open Server Panel из меню «Пуск» или «Рабочего стола».
 
@@ -67,12 +67,13 @@
 
 ![14](https://user-images.githubusercontent.com/1829509/184808958-ca8540fd-c79f-4a26-91bf-a724cc655c45.png)
 
-Открываем окно настроек Open Server.
+Открываем окно настроек Open Server Panel.
 
 ![15](https://user-images.githubusercontent.com/1784545/81086170-d4bab800-8f00-11ea-9431-eddd234266d2.png)
 
 На вкладке «Основные» устанавливаем флажки «Автозапуск сервера» и «Запускать вместе с Windows».
-Также рекомендуется снять флажок «Автоматически проверять наличие новых версий».
+
+> Также рекомендуется снять флажок «Автоматически проверять наличие новых версий».
 
 ![16](https://user-images.githubusercontent.com/1829509/184809030-e0be8cd4-75b4-4241-b0c6-85a8c78c1a55.png)
 
@@ -118,18 +119,18 @@
 
 #### Невозможно занять порт поскольку он уже используется
 
-Если какая-то программа занимает стандартные порты 80 или 443 и при запуске Open Server появляются ошибки:
+Если какая-то программа занимает стандартные порты 80 или 443 и при запуске Open Server Panel появляются ошибки:
 
 ![22](https://user-images.githubusercontent.com/1784545/81086182-d71d1200-8f00-11ea-85bc-c0a3f8091aa9.png)
 
 ![23](https://user-images.githubusercontent.com/1784545/81086185-d71d1200-8f00-11ea-8c65-fc627e11bb42.png)
 
-То в настройках Open Server следует переопределить стандартные порты. Для этого открываем настройки Open Server, переходим на вкладку «Сервер»
+То в настройках Open Server Panel следует переопределить стандартные порты. Для этого открываем настройки Open Server Panel, переходим на вкладку «Сервер»
 и выставляем параметры как на снимке.
 
 ![24](https://user-images.githubusercontent.com/1784545/81086187-d7b5a880-8f00-11ea-915f-aaffbd142185.png)
 
-Запускаем Open Server и открываем страницу с web-TLO, принудительно указывая номер порта http://webtlo.local:801, который ввели в настройках.
+Запускаем Open Server Panel и открываем страницу с web-TLO, принудительно указывая номер порта http://webtlo.local:801, который ввели в настройках.
 
 ![25](https://user-images.githubusercontent.com/1784545/81086189-d7b5a880-8f00-11ea-80b9-33bc3b166706.png)
 
@@ -139,7 +140,7 @@
 
 ![26](https://user-images.githubusercontent.com/1784545/81086190-d7b5a880-8f00-11ea-922f-3800aa95066a.png)
 
-Необходимо в настройках PHP указать корректный часовой пояс. Для этого откройте конфигурационный файл php.ini — Open Server →
+Необходимо в настройках PHP указать корректный часовой пояс. Для этого откройте конфигурационный файл php.ini: Open Server Panel →
 Дополнительно → Конфигурация → PHP-5.3 (вместо 5.3 может быть другая версия)
 
 ![27](https://user-images.githubusercontent.com/1784545/81086192-d84e3f00-8f00-11ea-83bd-7aadcbce534b.png)
@@ -148,7 +149,7 @@
 
 ![28](https://user-images.githubusercontent.com/1784545/81086194-d8e6d580-8f00-11ea-8d55-ec16883ed4e7.png)
 
-Сохраните изменения в файле и перезапустите Open Server.
+Сохраните изменения в файле и перезапустите Open Server Panel.
 
 ![29](https://user-images.githubusercontent.com/1784545/81086197-d8e6d580-8f00-11ea-8c80-c9e1c3b7313e.png)
 
@@ -156,7 +157,7 @@
 
 ![30](https://user-images.githubusercontent.com/1784545/81086198-d8e6d580-8f00-11ea-8d20-78d47d05face.png)
 
-Если при запуске Open Server появляется такое сообщение, необходимо в настройках Open Server на вкладке «Сервер» установить флажок
+Если при запуске Open Server Panel появляется такое сообщение, необходимо в настройках Open Server Panel на вкладке «Сервер» установить флажок
 «Не вносить изменения в HOSTS файл».
 
 ![31](https://user-images.githubusercontent.com/1784545/81086200-d97f6c00-8f00-11ea-8d63-9573026218a1.png)
@@ -166,6 +167,6 @@
 
 `echo 127.0.0.1 webtlo.local >> C:\Windows\System32\drivers\etc\hosts`
 
-После внесения всех изменений запустите Open Server.
+После внесения всех изменений запустите Open Server Panel.
 
 ![32](https://user-images.githubusercontent.com/1784545/81086178-d6847b80-8f00-11ea-94c8-9cb2bc7819c1.png)
