@@ -124,7 +124,8 @@ set current=%current:~1,-1%
 
 docker run -d --restart unless-stopped --name webtlo -v %current%\..\webtlo-data:/data -p 80:80 webtlo:%version%
 
-pause```
+pause
+```
 
 Данный скрипт делает следующее:
 * удаляет имеющиеся контейнеры с именем webtlo
