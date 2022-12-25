@@ -94,3 +94,45 @@ chmod 777 data
 и в Скачивание *.torrent файлов с заменой Passkey, Каталог: /tmp/
 
 Не забудьте сохранить все настройки.
+
+# Запуск на Windows скриптом
+
+Автор раздела предполагает, что вы осознаете, что делаете и на вашем ПК уже установлен Docker.
+
+В папке, где вы собираетесь хранить настройки и базу данных webtlo создайте и запустите следующий .bat файл. Имя может быть любым. К примеру webtlo-build.bat
+
+```docker rm --force webtlo
+rmdir /s /q .\webtlo-master
+
+powershell -Command "Invoke-WebRequest https://github.com/keepers-team/webtlo/archive/refs/heads/master.zip -OutFile webtlo.zip"
+powershell Expand-Archive webtlo.zip -DestinationPath ./
+del webtlo.zip
+
+@Echo off
+for /f "tokens=1,2 delims=:{} " %%A in (.\webtlo-master\version.json) do (
+    If "%%~A"=="version" set version=%%B
+)
+set version=%version:~1,-2%
+@Echo on
+
+docker build -t webtlo:%version% .\webtlo-master
+
+rmdir /s /q .\webtlo-master
+
+set current=%0
+set current=%current:~1,-1%
+
+docker run -d --restart unless-stopped --name webtlo -v %current%\..\webtlo-data:/data -p 80:80 webtlo:%version%
+
+pause```
+
+Данный скрипт делает следующее:
+* удаляет имеющиеся контейнеры с именем webtlo
+* скачивает последнюю вервию с гитхаба (не последний релиз, а именно актуальный мастер)
+* разархивирует код
+* находит в файле конфига текущую версию
+* создает образ на основе кода с именем webtlo и версией из конфига
+* создает и запускает контейнер на основе этого образа с именем webtlo и автоматическим перезапуском
+* удаляет созданные в процессе ненужные файлы
+
+В папке рядом со скриптом будет создана папка **webtlo-data** — в ней будут лежать все настройки и база данных.
