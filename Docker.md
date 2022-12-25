@@ -108,12 +108,7 @@ powershell -Command "Invoke-WebRequest https://github.com/keepers-team/webtlo/ar
 powershell Expand-Archive webtlo.zip -DestinationPath ./
 del webtlo.zip
 
-@Echo off
-for /f "tokens=1,2 delims=:{} " %%A in (.\webtlo-master\version.json) do (
-    If "%%~A"=="version" set version=%%B
-)
-set version=%version:~1,-2%
-@Echo on
+for /f "delims=" %%a in (' powershell "(Get-Content .\webtlo-master\version.json | ConvertFrom-Json).version" ') do set "version=%%a"
 
 docker build -t webtlo:%version% .\webtlo-master
 
