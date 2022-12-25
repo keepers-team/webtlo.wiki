@@ -8,20 +8,20 @@
 
 Скачиваем приложение:
 ```
-wget https://github.com/keepers-team/webtlo/archive/refs/heads/master.zip
-unzip -o webtlo.zip -d ./
-rm -f webtlo.zip
+wget https://github.com/keepers-team/webtlo/archive/refs/heads/master.tar.gz && \
+tar -xzvf ./master.tar.gz > /dev/null && \
+rm -f master.tar.gz
 ```
 
 Создаем образ:
 ```
-docker build -t webtlo .\webtlo-master
+docker build -t webtlo-master ./webtlo-master
 ```
 
 Не всегда есть возможность использовать сеть хоста для контейнера, банально по причине, что порт 80 уже занят кем-то другим. Также будем использовать volume, это позволит контейнеру использовать папку в которой лежит webtlo и наши данные. Можно выключать и удалять контейнер - данные не пропадут.
 Команда запуска контейнера:
 ```
-docker run -d --restart unless-stopped --name webtlo -v ~/webtlo-data:/data -p 1844:80 webtlo
+docker run -d --restart unless-stopped --name webtlo -v $PWD/webtlo-data:/data -p 1844:80 webtlo-master
 ```
 в параметре `-v` до `:` впишите полный путь до папки, где вы собираетесь хранить базу данных и настройки.
 
@@ -29,8 +29,8 @@ Webtlo доступно по адресу `http://localhost:1844`, вместо 
 
 Убедитесь, что локальная папка с базой данных существует, и к ней есть права доступа:
 ```bash
-mkdir webtlo-data
-chmod 777 webtlo-data
+mkdir $PWD/webtlo-data
+chmod 777 $PWD/webtlo-data
 ```
 
 ### Настройки подключения торрент клиента
