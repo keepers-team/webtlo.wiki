@@ -13,15 +13,15 @@ unzip -o webtlo.zip -d ./
 rm -f webtlo.zip
 ```
 
-Создаем образ (версию указываем вручную):
+Создаем образ:
 ```
-docker build -t webtlo:2.9.9 .\webtlo-master
+docker build -t webtlo .\webtlo-master
 ```
 
 Не всегда есть возможность использовать сеть хоста для контейнера, банально по причине, что порт 80 уже занят кем-то другим. Также будем использовать volume, это позволит контейнеру использовать папку в которой лежит webtlo и наши данные. Можно выключать и удалять контейнер - данные не пропадут.
 Команда запуска контейнера:
 ```
-docker run -d --restart unless-stopped --name webtlo -v ~/webtlo-data:/data -p 1844:80 webtlo:2.9.9
+docker run -d --restart unless-stopped --name webtlo -v ~/webtlo-data:/data -p 1844:80 webtlo
 ```
 в параметре `-v` до `:` впишите полный путь до папки, где вы собираетесь хранить базу данных и настройки.
 
